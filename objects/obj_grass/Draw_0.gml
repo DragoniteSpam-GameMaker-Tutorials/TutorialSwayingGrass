@@ -1,7 +1,7 @@
-draw_sprite_ext(sprite_index, image_index, x, y, image_xscale, image_yscale, 0, #666666, 1);
+//draw_sprite_ext(sprite_index, image_index, x, y, image_xscale, image_yscale, 0, #666666, 1);
 
 var time = current_time / 1000;
-var time_offset = 6 * cos(time * 2);
+var time_offset = 6 * cos(time * 2 + x / 50 + y / 50);
 
 var uvs = sprite_get_uvs(sprite_index, image_index);
 
